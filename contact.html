@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Contact Page</title>
+      <link rel="stylesheet" href="style.css">
+      <script src="js/menu.js"></script>
+   </head>
+   <body>
+      <!-- Add navbar class -->
+      <nav class="navbar">
+         <!-- Add navbar-logo class -->
+         <a href="index.html"><img src="images/Name_logo.png" alt="logo"></a>
+         <!-- Add nav-link class -->
+         <div class="nav-links">
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="about.html">About</a></li>
+               <li><a href="catalog.html">Projects</a></li>
+               <li><a href="contact.html">Contact</a></li>
+            </ul>
+         </div>
+         <!-- Add hamburger class -->
+         <div class="hamburger" onclick="toggleMenu()" title="Menu">
+             <!-- Add special character for menu icon -->
+             &#9776;
+         </div>
+      </nav>
+      <main id="wrapper3">
+        <img src="images/robots.png" alt="robots">
+
+         <h1>Contact me!</h1>
+         <p>Interested in my skills? Send an inquiry!</p>
+         <form action="https://webdevbasics.net/script/demo.php" method="post">
+            <!-- add fieldset -->
+            <fieldset>
+                <p><small><strong>Note:</strong> Frields marked with an asterisk (<span class="required-asterisk">*</span>) are required.</small></p>
+                <!-- Add column class -->
+                <div class="two-columns">
+
+                    <div>
+                        <label>Check out my resume!</label> <br>
+                        <a class="button-link" href="Resume_NC.pdf" download>Download Resume</a>
+                    </div> 
+
+
+
+                    <div>
+                        <!-- add input type/label  -->
+                        <label for="fullName">Full Name (First and Last name)<span class="required-asterisk">*</span></label>
+                        <input id="firstName" name="firstName" type="text" required aria-required="true">
+                    </div>
+
+                    <div>
+                        <!-- add input type/label  -->
+                        <label for="email">Email Address<span class="required-asterisk">*</span></label>
+                        <input id="email" name="email" type="email" required aria-required="true">
+                    </div>
+
+                    <div>
+                        <!-- add input type/label  -->
+                        <label for="telephone">Phone Number<span class="required-asterisk">*</span></label>
+                        <input id="telephone" name="telephone" type="tel" required aria-required="true">
+                    </div>
+
+
+
+                    <div>
+                        <!-- add input type/label  -->
+                        <label for="Birthday">Date of Birth<span class="required-asterisk">*</span></label>
+                        <input id="Birthday" name="Birthday" type="date" required aria-required="true">
+                    </div>
+
+                
+
+                    <div>
+                        <!-- add select/label  -->
+                        <label for="Police">Is my hair cool?<span class="required-asterisk">*</span></label>
+                        <!-- add select/options -->
+                        <select id="Police" name="Police" required>
+                            <option disabled selected value="">
+                                Select Option
+                            </option>
+                            <option value="Yes">
+                                Yes
+                            </option>
+                            <option value="No">
+                                No
+                            </option>
+                            <option value="Maybe">
+                                Maybe
+                            </option>
+                            <option value="Idk">
+                                I don't know
+                            </option>
+                            </select>
+                    </div>
+
+
+
+                    <div>
+                        <!-- add label/textarea -->
+                        <label for="comments">Company Name</label> <br>
+                        <textarea id="comments" name="comments"></textarea>
+                    </div>
+
+
+
+
+                </div>
+                
+           </fieldset>
+            
+             <!-- Add column class -->
+            <div class="two-columns">
+                <div>
+                     <!-- add submit button -->
+                    <button type="submit">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Submit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</button>
+                </div>
+            </div>
+        <!-- close form -->
+            </form>
+      </main>
+      <footer>
+         <p><small>2026 - Nathanael Simanjuntak</small></p>
+     </footer>
+   </body>
+</html>

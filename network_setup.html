@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Blank Page</title>
+      <link rel="stylesheet" href="style.css">
+      <script src="js/menu.js"></script>
+   </head>
+   <body>
+      <!-- Add navbar class -->
+      <nav class="navbar">
+         <!-- Add navbar-logo class -->
+         <a href="index.html"><img src="images/Name_logo.png" alt="logo"></a>
+         <!-- Add nav-link class -->
+         <div class="nav-links">
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="about.html">About</a></li>
+               <li><a href="catalog.html">Projects</a></li>
+               <li><a href="contact.html">Contact</a></li>
+            </ul>
+         </div>
+         <!-- Add hamburger class -->
+         <div class="hamburger" onclick="toggleMenu()" title="Menu">
+             <!-- Add special character for menu icon -->
+             &#9776;
+         </div>
+      </nav>
+     <main id="wrapper2">
+        <img src="images/proxmox1.jpg" class="about-image" alt="proxmox setup">
+         <h1>Business Network Setup</h1>
+         <p>For my final project in  Niagara College, I simulated a business network environment using Proxmox VE</p>
+		 <p>I implemented various services such as a domain controller, file server, and email server, VOIP phone system, another domain controller, High availability / failover servers, firewalls, network security, and a web server that supported use from 1000+ concurrent users. Documentation reading was absolutely necessary to get all the systems to work with eachother seamlessly.</p>
+       
+         <p>Plenty of trial and error went into implementing this project, but eventually i ended up with a setup i was satisfied with. The nice thing about virtual machines is that you could make templates to copy for later in the event that one or more of your installations messes up.</p>
+      </main>
+      <footer>
+        <p><small>WEBD1102 - Nathanael Simanjuntak</small></p>
+    </footer>
+   </body>
+</html></content>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Hamburger Menu Navigation</title>
+      <link rel="stylesheet" href="style.css">
+      <script src="js/menu.js"></script>
+   </head>
+   <body>
+      <!-- Add navbar class -->
+      <nav class="navbar">
+         <!-- Add navbar-logo class -->
+         <a href="index.html"><img src="images/Name_logo.png" alt="logo"></a>
+         <!-- Add nav-link class -->
+         <div class="nav-links">
+            <ul>
+               <li><a href="index.html">Home</a></li>
+               <li><a href="about.html">About</a></li>
+               <li><a href="catalog.html">Projects</a></li>
+               <li><a href="contact.html">Contact</a></li>
+            </ul>
+         </div>
+         <!-- Add hamburger class -->
+         <div class="hamburger" onclick="toggleMenu()" title="Menu">
+             <!-- Add special character for menu icon -->
+             &#9776;
+         </div>
+      </nav>
+      <main id="wrapper">
+         <h1>Projects</h1>
+         <p>Welcome to my page of projects! Here I list out completed and current projects that I work on. Click on the images to learn more!</p>
+         <div class="collection">
+            
+          <a href="network_setup.html" class="product-link">
+          <div class="product">
+            <img src="images/Proxmox.jpg" alt="proxmox">
+            <div class="product_name">
+              <h3>Business network setup</h3>
+              <p>
+                Virtualized multiple interconnected services using Proxmox VE, including a domain controller, file server, and web server, to demonstrate proficiency in network administration and virtualization technologies.
+              </p>
+            </div>
+
+            </div>
+          </a>
+
+            <a href="server_hardware.html" class="product-link">
+            <div class="product">
+              <img src="images/blade-server.png" alt="blade-server">
+              <div class="product_name">
+                <h3>Server hardware maintenance</h3>
+                <p>
+                  Hardware maintenance on blade servers, including component replacement and troubleshooting.
+                </p>
+              </div>
+
+            </div>
+            </a>
+
+            <a href="headset_repair.html" class="product-link">
+            <div class="product">
+              <img src="images/Headset0.png" alt="headset">
+              <div class="product_name">
+                <h3>Virtual Reality headset repair</h3>
+                <p>
+                  Repaired a Virtual Reality headset by diagnosing and replacing a faulty  charge port.
+                </p>
+              </div>
+
+            </div>
+            </a>
+
+            
+            <div class="product">
+              <img src="images/Coool.png" alt="Button">
+              <div class="product_name">
+                <h3>And much more to come!</h3>
+                <p>
+                  Other projects will be added here as time goes on.
+                </p>
+              </div>
+
+            </div>
+            </a>
+
+            
+
+          </div>
+      </main>
+      <footer>
+        <p><small>WEBD1102 - Nathanael Simanjuntak</small></p>
+    </footer>
+   </body>
+</html>
